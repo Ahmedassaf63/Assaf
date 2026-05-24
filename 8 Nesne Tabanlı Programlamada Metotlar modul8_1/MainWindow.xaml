@@ -1,0 +1,19 @@
+﻿<Window x:Class="HesaplamaUygulamasi.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:HesaplamaUygulamasi"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid Margin="-34,0,34,-6">
+        <Label x:Name="lblSayi1" Content="1 .Sayı" HorizontalAlignment="Left" Margin="76,73,0,0" VerticalAlignment="Top"/>
+        <Label x:Name="lblSayi2" Content="2 .Sayı" HorizontalAlignment="Left" Margin="75,120,0,0" VerticalAlignment="Top"/>
+        <Label x:Name="lblSonuc" Content="Sonuç" HorizontalAlignment="Left" Margin="77,160,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="textBox1" HorizontalAlignment="Left" Margin="142,77,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120"/>
+        <TextBox x:Name="textBox2" HorizontalAlignment="Left" Margin="142,124,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120"/>
+        <TextBox x:Name="textBox3" HorizontalAlignment="Left" Margin="142,164,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120"/>
+        <Button x:Name="btnHesapla" Content="Hesapla" HorizontalAlignment="Left" Margin="77,0,0,0" VerticalAlignment="Center" Click="btnHesapla_Click"/>
+
+    </Grid>
+</Window>
